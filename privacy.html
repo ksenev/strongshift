@@ -53,10 +53,9 @@
   <ul>
     <li><strong>Account details</strong> — your name and email address.</li>
     <li><strong>Training data you enter</strong> — roster and shift times, training goals, your workout log,
-      weights, reps and sets, run distances and times.</li>
-    <li><strong>Optional extras</strong> — a profile photo, and GPS route data for a workout if you choose to
-      sync it from a wearable.</li>
-    <li><strong>Roster uploads</strong> — a photo, PDF or spreadsheet of your roster, if you upload one.</li>
+      and the weights, reps and sets you record.</li>
+    <li><strong>Workouts from Apple Health</strong> — only if you connect it. See below.</li>
+    <li><strong>Optional extras</strong> — a profile photo.</li>
     <li><strong>Technical data</strong> — app version, device type and crash diagnostics.</li>
   </ul>
 
@@ -66,19 +65,30 @@
   training plan. We do not use it for advertising, we do not sell it, and we do not disclose it to employers,
   insurers, or data brokers.</p>
 
+  <h2>Apple Health</h2>
+  <p>Connecting Apple Health is optional, and the app works fully without it. If you turn it on, iOS asks your
+  permission first, and you can withdraw it at any time in <em>Settings &rsaquo; Privacy &amp; Security &rsaquo;
+  Health &rsaquo; Strongshift</em> without losing anything you have already logged.</p>
+  <p>The connection is <strong>read-only</strong>. Strongshift never writes to Apple Health and never changes
+  or deletes anything in your health record. We read completed workouts only — their type, start time and
+  duration — so that a session you have already done ticks itself off your plan. That includes workouts
+  written into Apple Health by other apps and devices, such as an Apple Watch, Garmin Connect or Strava.
+  We do not read any other health category.</p>
+  <p>Data read from Apple Health is treated exactly like the training data you enter by hand, and is used only
+  to build and track your plan. In line with Apple's requirements, we never use it for advertising or
+  marketing, never sell it, never use it for data mining, and never disclose it to any third party —
+  including employers, insurers and data brokers. Deleting your account removes it along with everything else.</p>
+
   <h2>How we use it</h2>
   <p>To build a plan that works around your roster, track your progress and streaks, run your account and
-  subscription, respond to your support messages, and diagnose faults.</p>
-  <p>When you upload a roster, the image or file is sent to Anthropic's Claude API purely to transcribe the
-  shifts into dates and shift codes. It is not used to train Anthropic's models, and we don't keep the file
-  after transcription — only the resulting shift codes.</p>
+  subscription, respond to your support messages, and diagnose faults. That is the whole list — we don't
+  profile you, and we don't use your training data for advertising.</p>
 
   <h2>Where it's stored, and who else touches it</h2>
   <p>Your data lives on your device and in our database. We use a small number of processors who handle data
   on our behalf, under contract:</p>
   <ul>
     <li><strong>Supabase</strong> — database and account hosting.</li>
-    <li><strong>Anthropic</strong> — roster transcription only, as described above.</li>
     <li><strong>Apple and RevenueCat</strong> — subscription processing. We never see your payment details.</li>
   </ul>
   <p>Some of these providers store or process data outside Australia. Access to your records is restricted to
