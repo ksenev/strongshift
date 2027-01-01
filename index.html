@@ -6,12 +6,12 @@
 <script>document.documentElement.classList.add("js")</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Strongshift — Strength training that adapts to your roster</title>
-<meta name="description" content="An adaptive strength training plan for shift workers, nurses and FIFO crews — rebuilds around your roster. Built by a critical care doctor. Launching Q1 2027.">
+<meta name="description" content="An adaptive strength training plan for shift workers, nurses and FIFO crews — rebuilds around your roster. Built by a critical care doctor. Out now on iPhone.">
 <meta name="theme-color" content="#1c1e24">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Strongshift">
 <meta property="og:title" content="Strongshift — Training that adapts to your roster">
-<meta property="og:description" content="An adaptive strength training plan for shift workers, nurses and FIFO crews — rebuilds around your roster. Built by a critical care doctor. Launching Q1 2027.">
+<meta property="og:description" content="An adaptive strength training plan for shift workers, nurses and FIFO crews — rebuilds around your roster. Built by a critical care doctor. Out now on iPhone.">
 <meta property="og:url" content="https://strongshift.app/">
 <meta property="og:image" content="https://strongshift.app/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -64,7 +64,7 @@ h2{font-size:clamp(28px,4.5vw,48px);margin-bottom:14px}
 .strip,.features,.pricing,footer{border-image:linear-gradient(90deg,transparent,var(--line) 12%,var(--line) 88%,transparent) 1}
 /* halve padding where two plain sections meet, so gaps match the bordered sections */
 .demo,.faq{padding-bottom:clamp(36px,4.5vw,60px)}
-.demo,.founder,.waitlist{padding-top:clamp(36px,4.5vw,60px)}
+.demo,.founder,.get-app{padding-top:clamp(36px,4.5vw,60px)}
 .different{padding-bottom:clamp(36px,4.5vw,60px)}
 @media (prefers-reduced-motion:reduce){
   .reveal{opacity:1;transform:none;transition:none}
@@ -106,8 +106,8 @@ nav{position:fixed;top:0;left:0;right:0;z-index:50;backdrop-filter:blur(20px);-w
 .hero h1 .accent{color:var(--orange);position:relative;white-space:nowrap}
 .hero .sub{margin:0 auto 34px;max-width:640px}
 .hero-capture{margin:0 auto;max-width:520px}
-.hero-capture .wl-form{margin:0}
-.hero-capture .wl-success{margin:10px 0 0;text-align:center}
+.store-btn{padding:16px 34px;font-size:17px;position:relative;z-index:1}
+.store-note{color:var(--muted);font-size:13.5px;margin-top:12px}
 .hero-demo-link{display:inline-block;margin-top:14px;color:var(--muted);font-size:14.5px;font-weight:500;transition:color .2s}
 .hero-demo-link:hover{color:var(--orange-soft)}
 .hero-props{display:flex;gap:26px;flex-wrap:wrap;justify-content:center;color:var(--muted);font-size:14px;margin-top:28px}
@@ -194,7 +194,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:50;backdrop-filter:blur(20px);-w
 @media (max-width:560px){
   section{padding:44px 0}
   .demo,.faq{padding-bottom:22px}
-  .demo,.founder,.waitlist{padding-top:22px}
+  .demo,.founder,.get-app{padding-top:22px}
   .different{padding-bottom:22px}
   .container{padding:0 16px}
   h2{font-size:clamp(26px,8vw,34px)}
@@ -238,10 +238,9 @@ nav{position:fixed;top:0;left:0;right:0;z-index:50;backdrop-filter:blur(20px);-w
   .price-grid{margin-top:38px;gap:26px}
   .price-card{padding:30px 24px}
   .price-card .amt{font-size:38px}
-  .founding{font-size:13.5px;padding:15px 18px}
   .faq summary{padding:17px 18px;font-size:15px}
   .faq details p{padding:0 18px 17px}
-  .waitlist .sub{margin-bottom:28px}
+  .get-app .sub{margin-bottom:28px}
 }
 
 /* ---------- FOUNDER ---------- */
@@ -268,8 +267,6 @@ nav{position:fixed;top:0;left:0;right:0;z-index:50;backdrop-filter:blur(20px);-w
 .price-card ul{list-style:none;margin-bottom:30px;flex:1}
 .price-card li{display:flex;gap:10px;align-items:flex-start;padding:7px 0;font-size:14.5px;color:#d9d7d3}
 .price-card li svg{flex:none;margin-top:4px}
-.founding{max-width:1000px;margin:22px auto 0;text-align:center;background:var(--orange-dim);border:1px dashed rgba(255,77,20,.5);border-radius:16px;padding:18px 24px;font-size:14.5px}
-.founding b{color:var(--orange-soft)}
 @media (max-width:720px){.price-grid{grid-template-columns:1fr}}
 
 /* ---------- FAQ ---------- */
@@ -281,17 +278,10 @@ nav{position:fixed;top:0;left:0;right:0;z-index:50;backdrop-filter:blur(20px);-w
 .faq details[open] summary::after{transform:rotate(45deg)}
 .faq details p{padding:0 24px 20px;color:var(--muted);font-size:14.5px}
 
-/* ---------- WAITLIST ---------- */
-.waitlist{text-align:center;overflow:hidden}
-.waitlist h2{font-size:clamp(34px,5vw,58px)}
-.waitlist .sub{margin:0 auto 38px}
-.wl-form{display:flex;gap:10px;max-width:520px;margin:0 auto;position:relative;z-index:1}
-.wl-form input{flex:1;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:15px 24px;color:var(--text);font-size:15px;font-family:var(--font-body);outline:none;transition:border-color .2s;min-width:0}
-.wl-form input:focus{border-color:var(--orange)}
-.wl-form input::placeholder{color:#6b6a67}
-.wl-success{display:none;max-width:520px;margin:0 auto;background:rgba(120,200,140,.1);border:1px solid rgba(120,200,140,.4);color:#7bcf92;border-radius:16px;padding:18px 24px;font-weight:500}
-.wl-note{margin-top:18px;font-size:13px;color:var(--muted)}
-@media (max-width:560px){.wl-form{flex-direction:column}.wl-form .btn{width:100%}}
+/* ---------- GET THE APP ---------- */
+.get-app{text-align:center;overflow:hidden}
+.get-app h2{font-size:clamp(34px,5vw,58px)}
+.get-app .sub{margin:0 auto 38px}
 
 /* ---------- FOOTER ---------- */
 footer{border-top:1px solid var(--line);padding:44px 0;background:var(--bg2)}
@@ -323,10 +313,8 @@ nav{transition:background-color .35s ease,border-color .35s ease}
 nav:not(.scrolled){background:rgba(28,30,36,0);border-bottom-color:transparent}
 /* faq answers */
 .faq details[open] p{animation:faqIn .35s ease}
-/* waitlist success */
-.wl-success{animation:rise .5s cubic-bezier(.2,.7,.2,1)}
 @media (prefers-reduced-motion:reduce){
-  .hero h1,.hero .sub,.hero-capture,.hero-props,.hero-screens,.hs,.wl-success,.faq details[open] p{animation:none!important;opacity:1!important}
+  .hero h1,.hero .sub,.hero-capture,.hero-props,.hero-screens,.hs,.faq details[open] p{animation:none!important;opacity:1!important}
 }
 </style>
 </head>
@@ -342,9 +330,9 @@ nav:not(.scrolled){background:rgba(28,30,36,0);border-bottom-color:transparent}
       <a href="#demo">Demo</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
-      <a class="btn btn-primary nav-cta" href="#waitlist">Join waitlist</a>
+      <a class="btn btn-primary nav-cta" href="https://apps.apple.com/app/id6847289977" data-store="nav">Get the app</a>
     </div>
-    <a class="btn btn-primary nav-cta-m" href="#waitlist">Join waitlist</a>
+    <a class="btn btn-primary nav-cta-m" href="https://apps.apple.com/app/id6847289977" data-store="nav">Get the app</a>
     <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
@@ -354,7 +342,7 @@ nav:not(.scrolled){background:rgba(28,30,36,0);border-bottom-color:transparent}
     <a href="#demo">Demo</a>
     <a href="#pricing">Pricing</a>
     <a href="#faq">FAQ</a>
-    <a href="#waitlist">Join waitlist →</a>
+    <a href="https://apps.apple.com/app/id6847289977" data-store="menu">Get the app →</a>
   </div>
 </nav>
 
@@ -364,13 +352,8 @@ nav:not(.scrolled){background:rgba(28,30,36,0);border-bottom-color:transparent}
     <h1>Training that adapts to <span class="accent">your roster.</span></h1>
     <p class="sub">Generic plans assume you sleep at night and train at 6am. Strongshift is a strength training plan for shift workers — nurses, doctors, FIFO and more — that rebuilds itself around your actual roster.</p>
     <div class="hero-capture">
-      <form class="wl-form" data-wl>
-        <input type="email" name="email" placeholder="you@nightshift.com" required aria-label="Email address">
-        <input type="hidden" name="ref" value="direct">
-        <button class="btn btn-primary" type="submit">Join the waitlist</button>
-      </form>
-      <div class="wl-success wl-ok">✓ You're on the list. We'll be in touch before launch.</div>
-      <div class="wl-success wl-err" style="border-color:rgba(240,90,90,.4);background:rgba(240,90,90,.08);color:#f09090">Something went wrong — try again.</div>
+      <a class="btn btn-primary store-btn" href="https://apps.apple.com/app/id6847289977" data-store="hero">Download on the App Store</a>
+      <p class="store-note">14-day free trial · iPhone</p>
       <a class="hero-demo-link" href="#demo">or see how it works ↓</a>
     </div>
     <div class="hero-props">
@@ -573,7 +556,7 @@ nav:not(.scrolled){background:rgba(28,30,36,0);border-bottom-color:transparent}
           <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff4d14" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Periodised strength programs</li>
           <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff4d14" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Progress tracking</li>
         </ul>
-        <a class="btn btn-ghost" href="#waitlist" style="width:100%">Start free trial</a>
+        <a class="btn btn-ghost" href="https://apps.apple.com/app/id6847289977" data-store="monthly" style="width:100%">Start free trial</a>
       </div>
       <div class="price-card pop reveal">
         <span class="pop-badge">Most popular</span>
@@ -587,10 +570,9 @@ nav:not(.scrolled){background:rgba(28,30,36,0);border-bottom-color:transparent}
           <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff4d14" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Early access to new programs</li>
           <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff4d14" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Priority support</li>
         </ul>
-        <a class="btn btn-primary" href="#waitlist" style="width:100%">Start free trial</a>
+        <a class="btn btn-primary" href="https://apps.apple.com/app/id6847289977" data-store="annual" style="width:100%">Start free trial</a>
       </div>
     </div>
-    <div class="founding reveal">🔥 <b>Founding member offer:</b> join the waitlist before launch and get <b>30% off your plan for the first year</b>.</div>
   </div>
 </section>
 
@@ -600,7 +582,7 @@ nav:not(.scrolled){background:rgba(28,30,36,0);border-bottom-color:transparent}
       <span class="kicker">FAQ</span>
       <h2>Questions, answered.</h2>
     </div>
-    <details class="reveal"><summary>When does Strongshift launch?</summary><p>Q1 2027. Waitlist members get first access to the beta, plus the founding member discount at launch.</p></details>
+    <details class="reveal"><summary>Where can I get Strongshift?</summary><p>It's out now on the App Store for iPhone (iOS 16.4 or later), with a 14-day free trial. There's no Android version yet.</p></details>
     <details class="reveal"><summary>Which roster patterns does it handle?</summary><p>All of them — straight days, permanent nights, rotating rosters, 4-on-4-off, FIFO swings, on-call blocks. If you can enter it, the engine can program around it.</p></details>
     <details class="reveal"><summary>What happens when my roster changes mid-week?</summary><p>Update your shifts and the week rebuilds instantly. Key sessions move to your best recovery windows; nothing heavy lands after a run of nights.</p></details>
     <details class="reveal"><summary>Do I need a gym?</summary><p>No. Choose a gym, home-equipment or bodyweight track when you set up. Hospital gym at 3am counts too.</p></details>
@@ -612,20 +594,13 @@ nav:not(.scrolled){background:rgba(28,30,36,0);border-bottom-color:transparent}
   </div>
 </section>
 
-<section class="waitlist" id="waitlist">
+<section class="get-app" id="waitlist">
   <div class="glow" style="width:700px;height:500px;background:radial-gradient(ellipse closest-side,rgba(255,77,20,.13),transparent 70%);bottom:-200px;left:50%;transform:translateX(-50%)"></div>
   <div class="container reveal">
-    <span class="kicker" style="justify-content:center">Early access</span>
+    <span class="kicker" style="justify-content:center">Out now</span>
     <h2>Train like your roster matters.</h2>
-    <p class="sub">Join the waitlist for first access and 30% off your first year at launch.</p>
-    <form class="wl-form" data-wl id="wlForm">
-      <input type="email" name="email" id="wlEmail" placeholder="you@nightshift.com" required aria-label="Email address">
-      <input type="hidden" name="ref" id="wlRef" value="direct">
-      <button class="btn btn-primary" type="submit" id="wlBtn">Join the waitlist</button>
-    </form>
-    <div class="wl-success wl-ok" id="wlSuccess">✓ You're on the list. We'll be in touch before launch — go get some sleep.</div>
-    <div class="wl-success wl-err" id="wlError" style="border-color:rgba(240,90,90,.4);background:rgba(240,90,90,.08);color:#f09090">Something went wrong — try again, or email hello@strongshift.app</div>
-    <p class="wl-note">No spam. One or two updates before launch, then your invite.</p>
+    <p class="sub">Add your roster and get a plan built around it. Free for 14 days.</p>
+    <a class="btn btn-primary store-btn" href="https://apps.apple.com/app/id6847289977" data-store="footer">Download on the App Store</a>
   </div>
 </section>
 
@@ -668,41 +643,11 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{
 }),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
-// ---------- Waitlist ----------
-(function(){
-  const ref=new URLSearchParams(window.location.search).get('ref');
-  if(ref)document.querySelectorAll('input[name="ref"]').forEach(el=>el.value=ref.slice(0,50));
-})();
-document.querySelectorAll('form[data-wl]').forEach(form=>{
-  form.addEventListener('submit',e=>{
-    e.preventDefault();
-    const btn=form.querySelector('button[type="submit"]'),
-          box=form.parentElement,
-          ok=box.querySelector('.wl-ok'),
-          err=box.querySelector('.wl-err'),
-          label=btn.textContent;
-    err.style.display='none';
-    btn.disabled=true;btn.textContent='Joining…';
-    fetch('https://formspree.io/f/xlgyzjwp',{
-      method:'POST',
-      body:new FormData(form),
-      headers:{'Accept':'application/json'}
-    }).then(r=>{
-      if(!r.ok)throw new Error('submit failed');
-      form.style.display='none';
-      ok.style.display='block';
-      track(form.id==='wlForm'?'waitlist-signup-footer':'waitlist-signup-hero');
-    }).catch(()=>{
-      err.style.display='block';
-      btn.disabled=false;btn.textContent=label;
-    });
-  });
-});
-
 // ---------- Analytics events (GoatCounter) ----------
 function track(name){
   if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:name,event:true});
 }
+document.querySelectorAll('[data-store]').forEach(a=>a.addEventListener('click',()=>track('app-store-click-'+a.dataset.store)));
 document.querySelectorAll('.hero-demo-link').forEach(a=>a.addEventListener('click',()=>track('demo-link-click')));
 
 // deep-link support (e.g. /#demo from Instagram bio)
